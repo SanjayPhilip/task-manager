@@ -1,0 +1,38 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  background: #f4f4f6;
+  min-height: 100vh;
+  color: #111;
+}
+
+input, select, button, textarea {
+  font-family: inherit;
+}
+
+input:focus, select:focus, textarea:focus {
+  outline: 2px solid #378ADD;
+  outline-offset: 1px;
+}
+
+:root {
+  --card-bg: #ffffff;
+  --col-bg: #efefef;
+  --col-hover-bg: #e6f0ff;
+  --border-color: #e0e0e0;
+  --text-primary: #111111;
+  --input-bg: #fafafa;
+}
+
+@media (prefers-color-scheme: dark) {
+  body { background: #0f0f12; color: #f0f0f0; }
+  :root {
+    --card-bg: #1e1e26;
+    --col-bg: #17171f;
+    --col-hover-bg: #1a2540;
+    --border-color: #2e2e3a;
+    --text-primary: #f0f0f0;
+    --input-bg: #1a1a22;
+  }
+}
